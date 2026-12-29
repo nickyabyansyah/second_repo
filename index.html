@@ -1,0 +1,107 @@
+<!doctype html><html lang="id"><head>
+  <!-- Pengaturan dokumen HTML5 --><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VALORANT | Player Showcase</title><link rel="stylesheet" href="style.css"><script defer src="script.js"></script></head><body>
+<header><nav class="container nav"><a class="brand" href="#home">VALORANT <span>/</span> SHOWCASE</a><div class="links"><a href="#about">About</a><a href="#agents">Agents</a><a href="#skins">Skins</a><a href="#stats">Stats</a><a href="#profile">Profile</a></div></nav></header>
+
+<!-- Konten utama website -->
+<main>
+<section id="home" class="hero"><div class="container hero-content"><p class="eyebrow">PERSONAL PLAYER SHOWCASE</p><h1>VALORANT</h1><p>My favorite games, agents, skin collections, and competitive statistics.</p><a class="btn" href="#about">Explore →</a></div></section>
+<section id="about" class="container section"><p class="eyebrow">01 / GAME</p><h2>About VALORANT</h2><p>VALORANT is a tactical first-person shooter from Riot Games. Two teams of five players compete as attackers and defenders. Attackers attempt to plant the Spike, while defenders try to prevent this or defuse it. Each agent possesses unique abilities that support teamwork.<div class="facts"><div><small>Developer</small><strong>Riot Games</strong></div><div><small>Genre</small><strong>Tactical FPS</strong></div><div><small>Mode</small><strong>5 vs 5</strong></div></div></section>
+<section id="agents" class="section alternate"><div class="container"><p class="eyebrow">02 / CHARACTERS</p><h2>Favorite Agents</h2><p>My four favorite agents represent four roles: Controller, Duelist, Initiator, and Sentinel. Select a card to view their abilities and descriptions.</p><!-- Daftar agent ditulis langsung dalam HTML -->
+      <div id="agent-list" class="cards">
+        <article class="card" data-kind="agent" data-name="Clove">
+          <div class="placeholder"><img class="item-image" alt="Clove" hidden></div>
+          <h3>Clove</h3>
+          <p class="item-role">Controller</p>
+          <p class="item-description">Controllers manage lines of sight using smoke. Clove can help their team by blocking off angles, and their smoke remains in place even after they have been eliminated.</p>
+          <button class="detail-btn" type="button">See the agent detail</button>
+        </article>
+        <article class="card" data-kind="agent" data-name="Reyna">
+          <div class="placeholder"><img class="item-image" alt="Reyna" hidden></div>
+          <h3>Reyna</h3>
+          <p class="item-role">Duelist</p>
+          <p class="item-description">Duelists create space and seek out duels. Reyna is well-suited for an aggressive playstyle, with abilities that capitalize on securing eliminations..</p>
+          <button class="detail-btn" type="button">See the agent detail</button>
+        </article>
+        <article class="card" data-kind="agent" data-name="Fade">
+          <div class="placeholder"><img class="item-image" alt="Fade" hidden></div>
+          <h3>Fade</h3>
+          <p class="item-role">Initiator</p>
+          <p class="item-description">Initiators help the team open up areas and gather information. Fade tracks down opponents and disrupts their positioning.</p>
+          <button class="detail-btn" type="button">See the agent detail</button>
+        </article>
+        <article class="card" data-kind="agent" data-name="Veto">
+          <div class="placeholder"><img class="item-image" alt="Veto" hidden></div>
+          <h3>Veto</h3>
+          <p class="item-role">Sentinel</p>
+          <p class="item-description">Sentinels guard areas and hinder attacks. Vetoes protect areas with abilities capable of countering enemy utility.</p>
+          <button class="detail-btn" type="button">See the agent detailt</button>
+        </article>
+      </div></div></section>
+<section id="skins" class="container section"><p class="eyebrow">03 / COLLECTION</p><h2>Favorite Skins</h2><p>Select a card to view the image, details, and a video preview, if available.</p><!-- Koleksi skin favorit -->
+      <div id="skin-list" class="cards">
+        <article class="card" data-kind="skin" data-name="Prelude to Chaos Vandal">
+          <div class="placeholder"><img class="item-image" alt="Prelude to Chaos Vandal" hidden></div>
+          <h3>Prelude to Chaos Vandal</h3>
+          <p class="item-role">Vandal</p>
+          <p class="item-description">A futuristic Vandal with a sleek design, unique sound effects, and a satisfying shooting experience..</p>
+          <button class="detail-btn" type="button">Lihat skin &amp; video</button>
+        </article>
+        <article class="card" data-kind="skin" data-name="Recon Phantom">
+          <div class="placeholder"><img class="item-image" alt="Recon Phantom" hidden></div>
+          <h3>Recon Phantom</h3>
+          <p class="item-role">Phantom</p>
+          <p class="item-description">A tactical Phantom with a realistic military design, smooth firing sounds, and a classic FPS feel.</p>
+          <button class="detail-btn" type="button">Lihat skin &amp; video</button>
+        </article>
+        <article class="card" data-kind="skin" data-name="Forsaken Operator">
+          <div class="placeholder"><img class="item-image" alt="Forsaken Operator" hidden></div>
+          <h3>Forsaken Operator</h3>
+          <p class="item-role">Operator</p>
+          <p class="item-description">An elegant Operator featuring a luxurious golden design, mystical elements, and a powerful shooting sound.</p>
+          <button class="detail-btn" type="button">Lihat skin &amp; video</button>
+        </article>
+        <article class="card" data-kind="skin" data-name="Ion Sheriff">
+          <div class="placeholder"><img class="item-image" alt="Ion Sheriff" hidden></div>
+          <h3>Ion Sheriff</h3>
+          <p class="item-role">Sheriff</p>
+          <p class="item-description">A futuristic Sheriff with a clean white design, energy-based effects, and satisfying laser-like sounds.</p>
+          <button class="detail-btn" type="button">Lihat skin &amp; video</button>
+        </article>
+        <article class="card" data-kind="skin" data-name="Singularity Spectre">
+          <div class="placeholder"><img class="item-image" alt="Singularity Spectre" hidden></div>
+          <h3>Singularity Spectre</h3>
+          <p class="item-role">Spectre</p>
+          <p class="item-description">A cosmic-themed Spectre with dark futuristic visuals, mysterious energy effects, and unique animations.</p>
+          <button class="detail-btn" type="button">Lihat skin &amp; video</button>
+        </article>
+        <article class="card" data-kind="skin" data-name="Prelude to Chaos Stinger">
+          <div class="placeholder"><img class="item-image" alt="Prelude to Chaos Stinger" hidden></div>
+          <h3>Prelude to Chaos Stinger</h3>
+          <p class="item-role">Stinger</p>
+          <p class="item-description">An aggressive Stinger with a dark mechanical design, powerful sound effects, and an intimidating appearance.</p>
+          <button class="detail-btn" type="button">Lihat skin &amp; video</button>
+        </article>
+        <article class="card" data-kind="skin" data-name="VCT 2026 Sigil">
+          <div class="placeholder"><img class="item-image" alt="VCT 2026 Sigil" hidden></div>
+          <h3>VCT 2026 Sigil</h3>
+          <p class="item-role">Melee</p>
+          <p class="item-description">A competitive-themed skin featuring a modern esports aesthetic and a distinctive VCT identity.</p>
+          <button class="detail-btn" type="button">Lihat skin &amp; video</button>
+        </article>
+        <article class="card" data-kind="skin" data-name="Rogue Bandit">
+          <div class="placeholder"><img class="item-image" alt="Rogue Bandit" hidden></div>
+          <h3>Rogue Bandit</h3>
+          <p class="item-role">Bandit</p>
+          <p class="item-description">A stylish Bandit with a distinctive rogue-inspired design and a satisfying shooting experience.</p>
+          <button class="detail-btn" type="button">Lihat skin &amp; video</button>
+        </article>
+      </div><p id="status" role="status"></p></section>
+
+<!-- Statistik kompetitif pemain -->
+<section id="stats" class="section alternate"><div class="container"><p class="eyebrow">04 / COMPETITIVE</p><h2>Player Statistics</h2><div class="facts"><div><img class="rank-icon" data-rank="Immortal 2" alt="Ikon Immortal 2" src="immortal.svg"><small>Peak Rank</small><strong>Immortal 2</strong></div><div><img class="rank-icon" data-rank="Ascendant 1" alt="Ikon Ascendant 1" src="ascendant.svg"><small>Current Rank</small><strong>Ascendant 1</strong></div><div><small>K/D Ratio</small><strong>1.4</strong></div><div><small>Headshot</small><strong>29%</strong></div><div><small>Win Rate</small><strong>52%</strong></div><div><small>Kills</small><strong>4,112</strong></div><div><small>Deaths</small><strong>3,326</strong></div></div></div></section>
+
+<!-- Profil pembuat website -->
+<section id="profile" class="container section"><p class="eyebrow">05 / CREATOR</p><h2>About Me</h2><p>Nama: Nicky Abyansyah · Kelas: R3E</p><p>Website tugas final HTML5, CSS, dan JavaScript.</p></section></main><footer>Fan-made showcase · Bukan situs resmi Riot Games.</footer>
+
+<!-- Dialog detail yang dikendalikan JavaScript -->
+<dialog id="detail"><button id="close" aria-label="Tutup">×</button><div id="detail-content"></div></dialog></body></html>
